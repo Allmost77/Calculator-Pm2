@@ -15,5 +15,12 @@ namespace Calc_Test
         {
             Assert.Pass();
         }
+
+        [Test]
+        public void AddUnitTest()
+        {
+            var result = _calcEngine.Add(2, 3);
+            Assert.That(result, Is.EqualTo(5));
+        }
     }
 }

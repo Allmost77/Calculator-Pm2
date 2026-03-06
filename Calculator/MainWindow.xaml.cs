@@ -16,9 +16,25 @@ namespace Calculator
     /// </summary>
     public partial class MainWindow : Window
     {
+        private CalculatorEngine _calcEngine = new CalculatorEngine();
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        private void Add_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (!double.TryParse(Box1.Text, out double a)) throw new ArgumentException("Цифры пожайлуста");
+                if (!double.TryParse(Box2.Text, out double b)) throw new ArgumentException("Цифры пожайлуста");
+                var result = _calcEngine.Add(a, b);
+                Box3.Text = result.ToString();
+            }
+            catch (ArgumentException ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
