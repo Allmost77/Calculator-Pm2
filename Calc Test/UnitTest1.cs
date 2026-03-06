@@ -35,5 +35,11 @@ namespace Calc_Test
             var result = _calcEngine.Multiply(6, 3);
             Assert.That(result, Is.EqualTo(18));
         }
+        [Test]
+        public void PowerUnitTest()
+        {
+            double result = _calcEngine.Power(2, 3);
+            Assert.That(result, Is.EqualTo(8));
+        }
     }
 }

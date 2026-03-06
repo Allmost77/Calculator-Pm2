@@ -66,5 +66,16 @@ namespace Calculator
                 MessageBox.Show(ex.Message);
             }
         }
+         private void Power_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                if (!double.TryParse(Box1.Text, out double a)) throw new ArgumentException("Invalid input for base.");
+                if (!double.TryParse(Box2.Text, out double b)) throw new ArgumentException("Invalid input for exponent.");
+                Box3.Text = _calc.Power(a, b).ToString();
+            } catch(ArgumentException ex) { 
+                MessageBox.Show(ex.Message, "Input Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
     }
 }
