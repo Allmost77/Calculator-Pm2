@@ -47,5 +47,12 @@ namespace Calc_Test
             var result = _calcEngine.Sqrt(4);
             Assert.That(result, Is.EqualTo(2));
         }
+
+        [Test]
+        public void Divide_ValidInputs_ReturnsQuotient()
+        {
+            var result = _calcEngine.Divide(6, 3);
+            Assert.That(result, Is.EqualTo(2));
+        }
     }
 }
