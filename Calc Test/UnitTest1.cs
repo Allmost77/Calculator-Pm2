@@ -15,5 +15,12 @@ namespace Calc_Test
         {
             Assert.Pass();
         }
+
+        [Test]
+        public void Divide_ValidInputs_ReturnsQuotient()
+        {
+            var result = _calcEngine.Divide(6, 3);
+            Assert.That(result, Is.EqualTo(2));
+        }
     }
 }
