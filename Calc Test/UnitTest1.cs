@@ -41,5 +41,11 @@ namespace Calc_Test
             double result = _calcEngine.Power(2, 3);
             Assert.That(result, Is.EqualTo(8));
         }
+        [Test]
+        public void SqrtUnitTest() 
+        {
+            var result = _calcEngine.Sqrt(4);
+            Assert.That(result, Is.EqualTo(2));
+        }
     }
 }
