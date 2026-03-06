@@ -15,5 +15,12 @@ namespace Calc_Test
         {
             Assert.Pass();
         }
+
+        [Test]
+        public void MultiplyUnitTest()
+        {
+            var result = _calcEngine.Multiply(6, 3);
+            Assert.That(result, Is.EqualTo(18));
+        }
     }
 }

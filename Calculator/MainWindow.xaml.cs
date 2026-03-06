@@ -16,9 +16,25 @@ namespace Calculator
     /// </summary>
     public partial class MainWindow : Window
     {
+        private readonly CalculatorEngine _calc = new CalculatorEngine();
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        private void Multiply_Click(object sender, RoutedEventArgs e)
+        {
+            try 
+            {
+                if (!double.TryParse(Box1.Text, out double firstNum)) throw new Exception("Invalid input for the first number.");
+                if (!double.TryParse(Box2.Text, out double secondNum)) throw new Exception("Invalid input for the second number.");
+                var result = _calc.Multiply(firstNum, secondNum);
+                Box3.Text = result.ToString();
+            } 
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
