@@ -13,6 +13,7 @@
         <TextBox x:Name="Box3" HorizontalAlignment="Center" Margin="0,84,0,0" TextWrapping="Wrap" Text="Ответ" VerticalAlignment="Top" Width="280" Height="38"/>
         <Button Content="+" HorizontalAlignment="Left" Margin="23,173,0,0" VerticalAlignment="Top" Height="60" Width="53" Click="Add_Click"/>
 
+        <Button Content="-" HorizontalAlignment="Center" Margin="0,177,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.59,0.588" Height="56" Width="55" Click="Minus_Click"/>
 
 
     </Grid>

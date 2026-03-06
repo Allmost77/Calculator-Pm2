@@ -36,5 +36,20 @@ namespace Calculator
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void Minus_Click(object sender, RoutedEventArgs e)
+        {
+        try
+            {
+                if (!double.TryParse(Box1.Text, out double a)) throw new ArgumentException("Цифры пожайлуста");
+                if (!double.TryParse(Box2.Text, out double b)) throw new ArgumentException("Цифры пожайлуста");
+                var result = _calc.Minus(a, b);
+                Box3.Text = result.ToString();
+            }
+            catch (ArgumentException ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
     }
 }
