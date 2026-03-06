@@ -15,5 +15,11 @@ namespace Calc_Test
         {
             Assert.Pass();
         }
+        [Test]
+        public void PowerUnitTest()
+        {
+            double result = _calcEngine.Power(2, 3);
+            Assert.That(result, Is.EqualTo(8));
+        }
     }
 }
