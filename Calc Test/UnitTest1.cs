@@ -15,5 +15,11 @@ namespace Calc_Test
         {
             Assert.Pass();
         }
+        [Test]
+        public void SqrtUnitTest() 
+        {
+            var result = _calcEngine.Sqrt(4);
+            Assert.That(result, Is.EqualTo(2));
+        }
     }
 }
