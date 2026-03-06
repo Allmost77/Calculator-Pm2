@@ -16,7 +16,7 @@ namespace Calculator
     /// </summary>
     public partial class MainWindow : Window
     {
-        private CalculatorEngine _calcEngine = new CalculatorEngine();
+        private CalculatorEngine _calc = new CalculatorEngine();
         public MainWindow()
         {
             InitializeComponent();
@@ -28,7 +28,7 @@ namespace Calculator
             {
                 if (!double.TryParse(Box1.Text, out double a)) throw new ArgumentException("Цифры пожайлуста");
                 if (!double.TryParse(Box2.Text, out double b)) throw new ArgumentException("Цифры пожайлуста");
-                var result = _calcEngine.Minus(a, b);
+                var result = _calc.Minus(a, b);
                 Box3.Text = result.ToString();
             }
             catch (ArgumentException ex)
